@@ -1,4 +1,4 @@
-# 💫 About Me:
+
 👋 Hi, I’m Muhammad Sohaib<br><br>DevOps & Cloud Security Engineer focused on building secure, scalable, and production-ready cloud infrastructure.<br><br>I work across AWS and GCP, designing containerized systems using Docker and Docker Compose, automating deployments with GitHub Actions, and operating services behind Nginx with HTTPS. I have hands-on experience securing backend architectures, enforcing strict SSL/TLS validation, and managing cloud IAM and service accounts.<br><br>I approach DevOps with a security-first mindset and have explored container security and Linux kernel–level concepts. Recently, I’ve deployed secure Node.js and Next.js microservices with managed PostgreSQL and built end-to-end CI/CD pipelines for production workloads.<br><br>Currently, I’m expanding my expertise in AI for cybersecurity and cryptography, with the long-term goal of building DevSecOps-driven security platforms.<br><br>Open to collaboration on DevOps, cloud security, and infrastructure automation projects.<br>
 
 
